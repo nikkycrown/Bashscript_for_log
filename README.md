@@ -1,0 +1,1 @@
+# Bashscript_for_log
